@@ -6,6 +6,10 @@ MCP server implementation for TiDB (serverless) database.
 
 - uv (Python package installer)
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/c4pt0r-mcp-server-tidb).
+
 ## Installation
 
 ```
